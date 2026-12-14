@@ -1,0 +1,33 @@
+# ---- UI ----
+streamlit>=1.40.0
+
+# ---- Audio ingestion ----
+yt-dlp>=2024.10.0          # download audio from YouTube URLs
+imageio-ffmpeg>=0.5.1      # optional: bundled ffmpeg binary fallback
+
+# ---- Speech-to-text (local Whisper) ----
+openai-whisper>=20240930   # also handles Hindi -> English via task="translate"
+torch>=2.2.0
+numpy>=1.26.0
+
+# ---- LLM orchestration (LangChain LCEL + Mistral) ----
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-mistralai>=0.2.0
+langchain-text-splitters>=0.3.0
+pydantic>=2.7.0            # structured output for action items / decisions
+
+# ---- RAG (ChromaDB + HuggingFace embeddings) ----
+chromadb>=0.5.0
+langchain-chroma>=0.1.4
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+
+# ---- Translation fallback (optional, if you translate transcript text instead of using Whisper) ----
+# deep-translator>=1.11.4
+
+# ---- Export ----
+fpdf2>=2.8.0               # PDF export (needs a Unicode TTF font for Hindi text)
+
+# ---- Config ----
+python-dotenv>=1.0.1       # load MISTRAL_API_KEY from .env

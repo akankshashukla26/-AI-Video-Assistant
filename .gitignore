@@ -1,0 +1,47 @@
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# API Keys and Secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Generated media
+*.mp3
+*.wav
+*.mp4
+
+# Cache
+.cache/
+
+# Vector database
+vector_db/
+
+# Generated media
+*.mp3
+*.wav
+*.mp4
+
+# Environment
+.env
+.env.*
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
